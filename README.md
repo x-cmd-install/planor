@@ -47,12 +47,12 @@ Total: **1,875** lines of code across **36** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-10-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-03 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-04 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-09 | 0 | 0 | 0 | 0 | 0 | 3 |
+| 30d | 2026-12-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-04 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-05 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-10 | 0 | 0 | 0 | 0 | 0 | 3 |
 
 ## Release assets
 
@@ -86,6 +86,10 @@ Total: **1,875** lines of code across **36** files in the top 5 languages.
 | [planor_0.5.1_windows_armv6.tar.gz](https://github.com/mrusme/planor/releases/download/v0.5.1/planor_0.5.1_windows_armv6.tar.gz) | 3.0 MiB | `native/win/x64` |
 | [planor_0.5.1_windows_armv7.tar.gz](https://github.com/mrusme/planor/releases/download/v0.5.1/planor_0.5.1_windows_armv7.tar.gz) | 3.0 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **3** distros on [repology.org](https://repology.org/project/planor). **3** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
+
 ## Improve this data
 
 Install metadata for planor lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `planor` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -95,4 +99,4 @@ Install metadata for planor lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:59:12Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:58:16Z._
